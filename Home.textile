@@ -5,8 +5,13 @@ test
 ## two hh
 ### three hhh
 
-`conf t`
 
-`!`
+***
 
-`int g0/0`
+<pre><code>conf t
+!
+int g0/0
+shutdonwn
+do wr* # bq. 
+***
+</code></pre>
